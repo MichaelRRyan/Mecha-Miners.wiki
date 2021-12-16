@@ -1,0 +1,4 @@
+- WASD for movement.
+- Aim with the mouse cursor.
+- Fire with the left mouse button.
+- Activate the jetpack by holding W while in the air.
