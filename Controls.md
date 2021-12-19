@@ -1,4 +1,5 @@
 - WASD for movement.
 - Aim with the mouse cursor.
-- Fire with the left mouse button.
+- Fire the primary weapon with the left mouse button.
+- Fire the secondary weapon with the right mouse button.
 - Activate the jetpack by holding W while in the air.
